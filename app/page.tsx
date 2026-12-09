@@ -251,13 +251,13 @@ const projects: Project[] = [
   {
     id: "2",
     year: "2026",
-    shortName: "MindWell",
+    shortName: "MindTrack",
     role: "FULL-STACK DEVELOPER",
-    tech: ["MERN STACK", "MACHINE LEARNING", "TAILWIND CSS"],
+    tech: ["NEXT.JS", "TYPESCRIPT", "POSTGRESQL", "MACHINE LEARNING", "TAILWIND CSS"],
     description:
-      "An AI-powered mental health tracking platform built with the MERN stack and machine learning. Implemented secure authentication, MongoDB-based mood journal storage, interactive mood-trend dashboards, and personalized wellness insights.",
+      "A full-stack mental wellness platform built with Next.js, TypeScript, and Supabase PostgreSQL. Features Gmail SMTP 6-digit OTP verification, adaptive Ridge Regression and exponential smoothing mood forecasts, NLP journal sentiment analysis, and an AI wellness coach with CBT fallbacks.",
     image: "/images/mindwell.jpg",
-    link: "https://github.com/KUSH-Q-37/mindwell",
+    link: "https://mindtrack-eight-theta.vercel.app/",
   },
   {
     id: "3",
